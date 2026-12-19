@@ -1,17 +1,14 @@
-# C-04: Spatial Cyber Threat Reconstruction Engine
+# Spatial Cyber Threat Reconstruction Engine
 
 > **Real-time lateral movement detection with spatial awareness, evidence-based explainability, and human-in-the-loop response.**
-
-**Repository:** `CF26-C04-NEXORA`  
-**Hackathon:** Intelligent Systems Challenge 2026  
-**Build Sprint:** 48 hours  
+  
 **Status:** 🟡 In Development → Phase 2 (Engine + API)
 
 ---
 
 ## Table of Contents
 
-- [Problem Statement](#problem-statement)
+- [Problem](#problem)
 - [Solution Overview](#solution-overview)
 - [Visual Architecture Flowchart](#visual-architecture-flowchart)
 - [Attack Detection Timeline](#attack-detection-timeline-example)
@@ -36,7 +33,7 @@
 
 ---
 
-## Problem Statement
+## Problem
 
 Modern buildings (100+ devices, multi-floor, multi-segment) experience **lateral movement attacks** that traditional SIEM cannot reconstruct. Events are detected individually but never correlated into attack paths. Security teams are left without:
 
