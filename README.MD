@@ -1163,14 +1163,7 @@ curl http://localhost:8000/api/building/devices
 
 ---
 
-## License
-
-Hackathon Project — Intel Intelligent Systems Challenge 2026
-
----
-
-**Last Updated:** August 25, 2026  
-**Build Phase:** Phase 2 — Engine + API (Dashboard ✅ complete)  
-**Overall Status:** 🟡 In Development — 48-hour sprint  
+**Last Updated:** December 19, 2026  
+**Build Phase:** Phase 2 - Engine + API (Dashboard ✅ complete)    
 
 ---
